@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HOCKEYVERSE | Meet the Player</title>
+<style>
+:root{--green:#0b3d2e;--deep:#06291f;--mint:#b9f3d2;--gold:#f2c45c;--paper:#f4f7f2;--ink:#18352b}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink)}
+header{background:linear-gradient(120deg,var(--deep),#176746);color:white;padding:22px clamp(18px,5vw,64px);display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.brand{font-weight:900;letter-spacing:3px;font-size:22px}.tag{color:#c6ead4;font-size:12px;letter-spacing:1.5px}
+main{max-width:1120px;margin:auto;padding:34px 20px 60px}
+.intro{text-align:center;margin-bottom:25px}.eyebrow{color:#27734f;font-size:12px;font-weight:bold;letter-spacing:2px}
+h1{font-size:clamp(28px,5vw,44px);margin:9px 0;color:var(--deep)}
+.intro p{max-width:650px;margin:0 auto;color:#60766b;line-height:1.6}
+.layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(280px,.85fr);gap:22px;align-items:stretch}
+.player-card,.info-card{background:white;border-radius:22px;box-shadow:0 12px 35px #153c2b12;overflow:hidden;border:1px solid #e4ece5}
+.player-top{padding:18px 22px;display:flex;justify-content:space-between;align-items:center}
+.player-top strong{font-size:15px}.hint{font-size:12px;color:#73877c}
+.stage{position:relative;min-height:490px;background:radial-gradient(ellipse at 50% 40%,#277d55,#0c4934 68%,#083626);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.stage:before,.stage:after{content:"";position:absolute;border:1px solid #ffffff35;border-radius:50%;width:340px;height:340px}
+.stage:after{width:440px;height:440px}
+svg{height:465px;width:min(100%,520px);position:relative;z-index:1;overflow:visible}
+.click-part{cursor:pointer;transition:filter .2s,transform .2s;transform-box:fill-box;transform-origin:center}
+.click-part:hover{filter:drop-shadow(0 0 7px #ffe18b);transform:scale(1.035)}
+.click-part:focus{outline:none;filter:drop-shadow(0 0 8px white)}
+.player-caption{position:absolute;bottom:15px;color:#d9f3e3;font-size:11px;letter-spacing:2px;z-index:2}
+.info-card{padding:26px;display:flex;flex-direction:column;min-height:100%}
+.info-label{font-size:11px;letter-spacing:2px;color:#34815a;font-weight:bold}
+.info-card h2{font-size:28px;margin:10px 0 12px;color:var(--deep)}
+.info-card p{line-height:1.7;color:#5d7166;margin:0 0 18px}
+.fact{background:#f1f7f2;border-left:4px solid var(--gold);padding:14px 15px;border-radius:8px;color:#3d5a49;font-size:14px;line-height:1.55;margin-top:auto}
+.parts{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.parts button{border:1px solid #d8e6dc;background:white;color:#315b43;padding:9px 12px;border-radius:30px;font-weight:bold;cursor:pointer}
+.parts button.active,.parts button:hover{background:var(--green);color:white;border-color:var(--green)}
+footer{text-align:center;padding:20px;color:#7a8b80;font-size:12px}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.stage{min-height:420px}svg{height:410px}.info-card{min-height:290px}header{justify-content:center;text-align:center}}
+</style>
+</head>
+<body>
+<header><div class="brand">HOCKEYVERSE</div><div class="tag">INDIAN HOCKEY • LEARN THE GAME</div></header>
+<main>
+  <section class="intro">
+    <div class="eyebrow">INTERACTIVE PLAYER GUIDE</div>
+    <h1>Meet the Hockey Player</h1>
+    <p>Explore the equipment and uniform worn by a field hockey player. Tap or click the stick, jersey, shorts, shoes or protective gear to discover what each part does.</p>
+  </section>
+  <section class="layout">
+    <div class="player-card">
+      <div class="player-top"><strong>PLAYER 07 · FIELD HOCKEY</strong><span class="hint">Select a highlighted part ↘</span></div>
+      <div class="stage">
+        <svg viewBox="0 0 440 500" role="img" aria-label="Illustration of a field hockey player in uniform with a hockey stick">
+          <defs>
+            <linearGradient id="shirt" x1="0" x2="1"><stop stop-color="#ff993d"/><stop offset="1" stop-color="#e65c22"/></linearGradient>
+            <linearGradient id="sock" x1="0" x2="1"><stop stop-color="#f4f4e9"/><stop offset="1" stop-color="#cbd9ce"/></linearGradient>
+          </defs>
+          <!-- stick shaft and curved head -->
+          <g class="click-part" data-part="stick" tabindex="0" role="button" aria-label="Hockey stick">
+            <path d="M334 92 L385 424 Q390 449 370 455 Q350 460 346 438 L300 111" fill="none" stroke="#d9b47a" stroke-width="13" stroke-linecap="round"/>
+            <path d="M346 438 Q353 468 386 463 Q407 460 410 444" fill="none" stroke="#f0d3a0" stroke-width="13" stroke-linecap="round"/>
+            <path d="M334 92 L385 424" fill="none" stroke="#fff0ce" stroke-width="2" opacity=".7"/>
+          </g>
+          <!-- head and hair -->
+          <ellipse cx="204" cy="70" rx="39" ry="47" fill="#9b6040"/>
+          <path d="M166 65 Q162 17 207 19 Q248 20 242 70 Q229 43 205 44 Q185 45 166 65" fill="#182a25"/>
+          <path d="M169 75 Q204 90 240 73 L235 105 Q204 124 174 103Z" fill="#9b6040"/>
+          <!-- neck -->
+          <path d="M187 109 L185 139 L218 143 L218 109" fill="#9b6040"/>
+          <!-- arms -->
+          <path d="M158 148 Q133 171 126 231 L111 294 Q107 311 121 316 Q136 318 142 300 L171 225 L190 169Z" fill="#9b6040"/>
+          <path d="M236 146 Q265 160 278 220 L296 276 Q302 294 287 301 Q272 306 265 287 L240 228 L220 171Z" fill="#9b6040"/>
+          <!-- jersey -->
+          <g class="click-part" data-part="jersey" tabindex="0" role="button" aria-label="Hockey jersey">
+            <path d="M184 128 L157 137 L132 159 L151 207 L166 194 L160 274 Q204 292 250 274 L244 194 L259 207 L278 159 L250 137 L222 128 Q205 149 184 128Z" fill="url(#shirt)" stroke="#ffd1a6" stroke-width="2"/>
+            <path d="M184 128 Q204 160 222 128" fill="none" stroke="#fff1d9" stroke-width="7"/>
+            <path d="M204 166 L204 245" stroke="#ffcf9e" stroke-width="2" opacity=".7"/>
+            <text x="204" y="218" text-anchor="middle" font-size="33" font-weight="bold" fill="#fff4dd">7</text>
+            <path d="M134 161 L151 207 M276 161 L258 207" stroke="#fff0d9" stroke-width="5"/>
+          </g>
+          <!-- shorts -->
+          <g class="click-part" data-part="shorts" tabindex="0" role="button" aria-label="Sports shorts">
+            <path d="M160 267 Q204 283 249 267 L255 335 L218 340 L203 305 L188 340 L153 335Z" fill="#173f35" stroke="#d4f0df" stroke-width="2"/>
+            <path d="M204 286 L204 310" stroke="#f0c76a" stroke-width="3"/>
+          </g>
+          <!-- legs -->
+          <path d="M160 331 L190 337 L183 412 L174 454 L146 452 L151 405Z" fill="#9b6040"/>
+          <path d="M218 337 L250 331 L258 405 L267 452 L239 455 L224 412Z" fill="#9b6040"/>
+          <!-- socks / shin guards -->
+          <g class="click-part" data-part="socks" tabindex="0" role="button" aria-label="Hockey socks and shin guards">
+            <path d="M148 395 L183 397 L177 456 L142 456Z" fill="url(#sock)" stroke="#e6f2e8" stroke-width="2"/>
+            <path d="M225 397 L260 395 L267 456 L232 456Z" fill="url(#sock)" stroke="#e6f2e8" stroke-width="2"/>
+            <path d="M150 416 L180 416 M230 416 L263 416" stroke="#e87932" stroke-width="5"/>
+          </g>
+          <!-- shoes -->
+          <g class="click-part" data-part="shoes" tabindex="0" role="button" aria-label="Hockey shoes">
+            <path d="M142 448 Q160 459 177 449 L183 465 Q180 480 151 480 L119 476 Q115 465 142 448Z" fill="#f5f4e8" stroke="#18352b" stroke-width="3"/>
+            <path d="M235 449 Q252 459 267 448 L288 465 Q295 478 268 480 L239 477 Q230 467 235 449Z" fill="#f5f4e8" stroke="#18352b" stroke-width="3"/>
+            <path d="M128 473 L179 473 M245 473 L288 473" stroke="#e87932" stroke-width="4"/>
+          </g>
+          <!-- gloves -->
+          <g class="click-part" data-part="gloves" tabindex="0" role="button" aria-label="Gloves">
+            <path d="M106 291 Q119 280 135 293 L140 310 Q135 326 116 322 L104 312Z" fill="#f2c45c" stroke="#fff0c0" stroke-width="2"/>
+            <path d="M279 280 Q294 271 304 285 L310 302 Q306 317 289 312 L278 299Z" fill="#f2c45c" stroke="#fff0c0" stroke-width="2"/>
+          </g>
+          <!-- small ball -->
+          <circle cx="90" cy="450" r="10" fill="#fff" stroke="#cbd8d0" stroke-width="2"/>
+        </svg>
+        <div class="player-caption">TAP A PART TO EXPLORE</div>
+      </div>
+    </div>
+    <aside class="info-card" aria-live="polite">
+      <div class="info-label" id="infoLabel">PLAYER EQUIPMENT</div>
+      <h2 id="infoTitle">Choose an item</h2>
+      <p id="infoText">Click the hockey stick or any highlighted part of the player's uniform. Its name, purpose and a useful fact will appear here.</p>
+      <div class="fact" id="infoFact">Did you know? Field hockey players use a stick with a flat playing side to control, pass and hit the ball.</div>
+      <div class="parts" aria-label="Choose equipment">
+        <button class="active" data-choice="stick">Stick</button>
+        <button data-choice="jersey">Jersey</button>
+        <button data-choice="shorts">Shorts</button>
+        <button data-choice="socks">Socks & guards</button>
+        <button data-choice="shoes">Shoes</button>
+        <button data-choice="gloves">Gloves</button>
+      </div>
+    </aside>
+  </section>
+</main>
+<footer>HOCKEYVERSE · An interactive Indian Hockey learning project</footer>
+<script>
+const details={
+ stick:{label:"EQUIPMENT 01",title:"Hockey Stick",text:"The hockey stick is used to control, dribble, pass and shoot the ball. It has a flat side used to play the ball and a curved head at the bottom.",fact:"Most field hockey sticks are made from materials such as wood, fibreglass or carbon composites. Players choose a stick that suits their position and playing style."},
+ jersey:{label:"UNIFORM 01",title:"Jersey",text:"The jersey is the player's team shirt. Teammates wear matching team colours, while numbers help officials, spectators and teammates identify each player.",fact:"In a team match, players normally wear the same team design, while the goalkeeper wears a different-coloured shirt so they can be recognised easily."},
+ shorts:{label:"UNIFORM 02",title:"Sports Shorts",text:"Shorts allow players to run, bend, turn and move freely across the field. They are designed to be lightweight and comfortable during a fast game.",fact:"Freedom of movement matters in hockey because players often change direction quickly and stay in a low, balanced position."},
+ socks:{label:"PROTECTIVE GEAR",title:"Socks & Shin Guards",text:"Long hockey socks cover and help hold shin guards in place. Shin guards protect the lower legs from accidental contact with the ball or another player's stick.",fact:"Shin protection is important because the ball can move quickly during a match."},
+ shoes:{label:"FOOTWEAR",title:"Hockey Shoes",text:"Hockey shoes are designed to provide grip, stability and support while players accelerate, stop and change direction on the playing surface.",fact:"The right grip helps a player keep balance during quick turns and sudden stops."},
+ gloves:{label:"PROTECTIVE GEAR",title:"Gloves",text:"Hockey gloves help protect a player's hand, especially the hand positioned lower on the stick, from impact and contact with the playing surface.",fact:"Protective equipment can vary by player and competition rules. Goalkeepers use additional specialised protective gear."}
+};
+function selectPart(key){
+ const d=details[key]; if(!d)return;
+ document.getElementById("infoLabel").textContent=d.label;
+ document.getElementById("infoTitle").textContent=d.title;
+ document.getElementById("infoText").textContent=d.text;
+ document.getElementById("infoFact").textContent=d.fact;
+ document.querySelectorAll("[data-choice]").forEach(b=>b.classList.toggle("active",b.dataset.choice===key));
+}
+document.querySelectorAll(".click-part").forEach(part=>{
+ part.addEventListener("click",()=>selectPart(part.dataset.part));
+ part.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();selectPart(part.dataset.part)}});
+});
+document.querySelectorAll("[data-choice]").forEach(button=>button.addEventListener("click",()=>selectPart(button.dataset.choice)));
+selectPart("stick");
+</script>
+</body>
+</html>
